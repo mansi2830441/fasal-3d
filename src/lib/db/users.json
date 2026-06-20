@@ -1,0 +1,30 @@
+[
+  {
+    "id": "u_001",
+    "name": "Ravi Kumar",
+    "email": "ravi@fasal.in",
+    "passwordHash": "86b60f3f670e4b46c961f1f14ae2fe58:5783f541584dc680daa09cfd88d66da09b2763604bded132a110a614a715b766287a52cdb3793f86b648e86a6e66d4d67d9c77396126aeb636c0ab0661a94e25",
+    "role": "farmer"
+  },
+  {
+    "id": "u_002",
+    "name": "Priya Sharma",
+    "email": "priya@fasal.in",
+    "passwordHash": "c45af9d87e2d804da89c1e099aa00af8:c1ccd03e421edc2d7f1a7e45b3ee1c26b0f68615f2a517da0bf67773d4139fcf3aafd10ea5101fc3d80a7f147b115f852616abf716547dad54eb336798cd072c",
+    "role": "buyer"
+  },
+  {
+    "id": "u_1781936358769",
+    "name": "mansi",
+    "email": "Mansisharatkumar910@gmail.com",
+    "passwordHash": "bfca365cd4c8a08a084cb33fa3065328:9a2c829ad7b73b34e00d74b4862b83c5c9c06d6eb63440b48185bbac0e6c255a0744729be92853bf59982fbdb492c62df2bf02014b9110c8d1754e2b1f4a0d48",
+    "role": "farmer"
+  },
+  {
+    "id": "u_1781936538389",
+    "name": "mansi",
+    "email": "Mansisharatkumar2804@gmail.com",
+    "passwordHash": "77f2f010547eef0b80bd6cb69bd347db:ac2bb4b2b09f53efe3d5144e6e514ebc63c192ab303795c9b19d01ee13d56bda62b614c0614be2e3abf61d9f334dfea95e3ea2b85769e87f372d19f82433b913",
+    "role": "buyer"
+  }
+]
